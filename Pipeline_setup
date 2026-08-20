@@ -1,0 +1,28 @@
+1. A developer writes code on a Linux machine (Days 1-13)
+   using shell scripts (Days 16-21) and Git (Days 22-28)
+
+2. They push to GitHub, which triggers GitHub Actions (Days 40-49)
+
+3. The CI pipeline builds a Docker image (Days 29-37)
+   and pushes it to DockerHub
+
+4. The pipeline updates the Kubernetes manifest in Git
+   with the new image tag
+
+5. ArgoCD (Days 84-86) detects the change and syncs
+   to an EKS cluster (Days 81-83)
+
+6. The EKS cluster, provisioned by Terraform (Days 59-67)
+   and configured by Ansible (Days 68-72), runs the app
+
+7. Helm (Days 78-80) manages the deployment with
+   environment-specific values
+
+8. Prometheus, Grafana, and Loki (Days 73-77) monitor
+   metrics, logs, and traces
+
+9. If something breaks, an AI agent (Days 87-89)
+   diagnoses the issue and proposes a fix
+
+10. The fix goes through Git, ArgoCD syncs it,
+    and the cycle continues
